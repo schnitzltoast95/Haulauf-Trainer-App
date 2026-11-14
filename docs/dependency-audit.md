@@ -1,5 +1,7 @@
 # Dependency audit – 14 November 2026
 
+Follow-up: R8 and resource shrinking were subsequently enabled and tested. See [optimized release verification](r8-release-verification.md) for measured APK savings and device coverage. The cleanup-only findings below describe the earlier baseline.
+
 Scope: 85 unique binary artifacts on the release runtime classpath at commit 24b9c98 (open-source-license PR). Compared source imports/calls, the resolved dependency graph (excluding constraint-only/BOM edges), published POMs, and classes inside JAR/AAR files. This is a dependency-level audit, not a whole-program reachability analysis or proof that every class in a retained library executes.
 
 ## Result and applied cleanup

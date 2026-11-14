@@ -29,7 +29,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -121,12 +121,11 @@ fun SettingsScreen(
         topBar = {
             TopAppBar(
                 title = { Text(s.settings) },
-                navigationIcon = {},
-                actions = {
+                navigationIcon = {
                     AppIconButton(onClick = onClose) {
                         Icon(
-                            imageVector = Icons.Filled.Close,
-                            contentDescription = s.close,
+                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = s.back,
                             tint = MaterialTheme.colorScheme.onSurface
                         )
                     }
