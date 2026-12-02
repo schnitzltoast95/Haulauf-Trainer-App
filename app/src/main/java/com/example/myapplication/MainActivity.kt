@@ -15,8 +15,14 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.myapplication.ui.HaulaufApp
 import com.example.myapplication.ui.theme.MyApplicationTheme
+import com.example.myapplication.seasonal.SeasonalIconManager
 
 class MainActivity : ComponentActivity() {
+    override fun onResume() {
+        super.onResume()
+        SeasonalIconManager.refresh(this)
+    }
+
     private val requestPermission = registerForActivityResult(
         ActivityResultContracts.RequestPermission()
     ) {}

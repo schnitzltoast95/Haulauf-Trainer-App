@@ -66,6 +66,9 @@ fun StatisticsScreen(snapshot: StatisticsSnapshot, german: Boolean, onBack: () -
         } else {
             LazyColumn(Modifier.fillMaxSize().padding(padding), contentPadding = PaddingValues(20.dp),
                 verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                snapshot.seasonalChallenge?.let { challenge ->
+                    item { SeasonalChallengeCard(challenge, german) }
+                }
                 item { WeeklyChallengeCard(snapshot.challenge, german) }
                 item { StatisticsOverview(snapshot, german) }
                 item {
