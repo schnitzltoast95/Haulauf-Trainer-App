@@ -23,6 +23,9 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.example.myapplication.data.SeasonalCalendar
+import com.example.myapplication.data.SeasonalChallenge
+import com.example.myapplication.seasonal.rememberSeasonalClock
 
 @Composable
 fun HaulaufApp(
@@ -37,6 +40,13 @@ fun HaulaufApp(
     val statisticsSnapshot by viewModel.statisticsSnapshot.collectAsState()
     val ttsSpeechRate by viewModel.ttsSpeechRate.collectAsState()
     val ttsVoiceName by viewModel.ttsVoiceName.collectAsState()
+    val seasonalNow = rememberSeasonalClock()
+    val seasonalEvent = SeasonalCalendar.eventAt(seasonalNow)
+    val seasonalChallenge = seasonalEvent?.let { event ->
+        statisticsSnapshot.seasonalChallenge?.takeIf { it.event.key == event.key }
+            ?: SeasonalChallenge(event, 0)
+    }
+    LaunchedEffect(seasonalNow) { viewModel.refreshStatistics(seasonalNow) }
 
     val globalAudio by viewModel.globalAudio.collectAsState()
     var editing by rememberSaveable { mutableStateOf<SavedPreset?>(null) }
@@ -73,6 +83,7 @@ fun HaulaufApp(
         startDestination = "home"
     ) {
         composable("home") {
+            LaunchedEffect(Unit) { viewModel.refreshStatistics(seasonalNow) }
             HomeScreen(
                 preset = preset,
                 allMoves = allMoves,
@@ -86,13 +97,15 @@ fun HaulaufApp(
                 onOpenMoveDetails = { navController.navigate("move_audio_list") },
                 onOpenSettings = { navController.navigate("settings") },
                 onOpenPresets = { navController.navigate("presets") },
-                onOpenStatistics = { navController.navigate("statistics") }
+                onOpenStatistics = { navController.navigate("statistics") },
+                seasonalEvent = seasonalEvent,
+                seasonalChallenge = seasonalChallenge
             )
         }
         composable("statistics") {
             LaunchedEffect(Unit) { viewModel.refreshStatistics() }
             StatisticsScreen(
-                snapshot = statisticsSnapshot,
+                snapshot = statisticsSnapshot.copy(seasonalChallenge = seasonalChallenge),
                 german = uiLanguage == "de",
                 onBack = { navController.popBackStack() },
             )
@@ -227,7 +240,8 @@ fun HaulaufApp(
                 onUiLanguageChange = viewModel::saveUiLanguage,
                 onPresetChange = { viewModel.saveGlobalAudio(AudioLevels.from(it)) },
                 onClose = { navController.popBackStack() },
-                onOpenLicenses = { navController.navigate("licenses") }
+                onOpenLicenses = { navController.navigate("licenses") },
+                goldenNoodleKey = SeasonalCalendar.goldenNoodleKeyAt(seasonalNow)
             )
         }
 

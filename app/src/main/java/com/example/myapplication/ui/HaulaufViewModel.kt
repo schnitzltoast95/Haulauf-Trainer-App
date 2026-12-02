@@ -228,8 +228,8 @@ class HaulaufViewModel(application: Application) : AndroidViewModel(application)
         viewModelScope.launch { startTraining(preset.value) {} }
     }
 
-    fun refreshStatistics() {
-        viewModelScope.launch { _statisticsSnapshot.value = statistics.snapshot(allMoves.value) }
+    fun refreshStatistics(now: java.util.Calendar = java.util.Calendar.getInstance()) {
+        viewModelScope.launch { _statisticsSnapshot.value = statistics.snapshot(allMoves.value, now) }
     }
 
     fun getMoveOverride(moveId: String): String? = moveOverrides.value[moveId]

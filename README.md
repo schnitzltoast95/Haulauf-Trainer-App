@@ -15,6 +15,15 @@ Historical fencing solo training app for Android. The app announces moves via au
 - **Safe removal** – Deleting a custom move names affected templates and removes references; empty templates remain editable
 - **Advanced Settings** – Collapsible no-immediate-repetition, metronome, end beep and start countdown; move weighting is separately revealed
 - **Global audio levels** – Shared levels in Settings; existing per-training levels are retained until shared levels are selected and can be restored
+- **Offline seasonal decorations** – Christmas and Halloween return automatically each year, with matching launcher icons and local training challenges. World Pasta Day adds a hidden annual discovery.
+
+## Seasonal calendar
+
+All artwork and dates ship in the app. Local device time determines the current season; no server or annual content update is needed. Christmas runs December 1–31 (120 completed cut calls), and Halloween October 24–31 (31). No Easter decoration or challenge is included; its replacement is undecided. [World Pasta Day is October 25](https://www.worldpastaday.org/): a tiny golden noodle is hidden only at the very bottom of Settings, below the open-source licenses link; tapping it reveals the occasion and saves the discovery for that year. Halloween decorations, its launcher icon and its challenge stay active that day. No Pasta Day banner, separate challenge or special launcher icon reveals the surprise.
+
+The home screen shows seasonal progress; Statistics shows the full challenge alongside the existing weekly challenge. Seasonal goals count only completed cut calls inside their local calendar window. App artwork refreshes while visible and on resume; launcher aliases also refresh after clock/time-zone/date changes, reboot and app updates. A daily inexact, non-waking alarm refreshes the launcher when Android permits it; launcher caching and sleep can delay that icon change.
+
+For isolated device previews, build with `-I tools/seasonal-review.init.gradle`; the separate **Haulauf Saison-Test** app uses application ID `com.example.myapplication.seasonalreview`. `SeasonalDecorationsDeviceTest`, `SeasonalLauncherInstrumentedTest` and `SeasonalStatisticsRepositoryDeviceTest` exercise injected dates without changing the phone clock. Screenshots are saved to the review app's external files directory. `SeasonalCalendarTest` covers local midnight, ordinary spring dates, time zones, daylight saving, yearly renewal and progress boundaries.
 
 ## Custom Audio Assets
 

@@ -93,7 +93,8 @@ fun SettingsScreen(
     onClose: () -> Unit,
     legacyAudio: Boolean = false,
     onUseLegacyAudio: () -> Unit = {},
-    onOpenLicenses: () -> Unit = {}
+    onOpenLicenses: () -> Unit = {},
+    goldenNoodleKey: String? = null,
 ) {
     val s = LocalStrings.current
     val context = LocalContext.current
@@ -295,6 +296,11 @@ fun SettingsScreen(
 
             TextButton(onClick = onOpenLicenses, modifier = Modifier.fillMaxWidth()) {
                 Text(if (german) "Open-Source-Lizenzen" else "Open-source licenses")
+            }
+            if (goldenNoodleKey != null) {
+                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.CenterEnd) {
+                    GoldenNoodle(goldenNoodleKey, german)
+                }
             }
         }
     }
