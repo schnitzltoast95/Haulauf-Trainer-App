@@ -1,0 +1,8 @@
+// Separate local app for seasonal previews, with its own training data and launcher aliases.
+allprojects { p ->
+    p.plugins.withId('com.android.application') {
+        p.android.buildFeatures.resValues = true
+        p.android.buildTypes.debug.applicationIdSuffix = '.seasonalreview'
+        p.android.buildTypes.debug.resValue 'string', 'app_name', 'Haulauf Saison-Test'
+    }
+}
