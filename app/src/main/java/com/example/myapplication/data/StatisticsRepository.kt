@@ -18,6 +18,7 @@ data class StatisticsSnapshot(
     val moves: List<MoveStat> = emptyList(),
     val badgeCounts: Map<String, Int> = emptyMap(),
     val challenge: WeeklyChallenge = WeeklyChallenge(0, 0, 30),
+    val seasonalChallenge: SeasonalChallenge? = null,
 )
 
 /** One row per completed reaction window. Session and unit form an idempotency key. */
@@ -61,8 +62,10 @@ class StatisticsRepository(context: Context) : SQLiteOpenHelper(context, "traini
         )
     }
 
-    suspend fun snapshot(activeMoves: List<Move>): StatisticsSnapshot = withContext(Dispatchers.IO) {
-        val now = Calendar.getInstance()
+    suspend fun snapshot(
+        activeMoves: List<Move>,
+        now: Calendar = Calendar.getInstance(),
+    ): StatisticsSnapshot = withContext(Dispatchers.IO) {
         val yearStart = (now.clone() as Calendar).apply {
             set(Calendar.MONTH, Calendar.JANUARY)
             set(Calendar.DAY_OF_MONTH, 1)
@@ -136,6 +139,11 @@ class StatisticsRepository(context: Context) : SQLiteOpenHelper(context, "traini
             moves = moves,
             badgeCounts = badgeCounts,
             challenge = WeeklyChallenge(challengeType, progress, target),
+            seasonalChallenge = SeasonalCalendar.eventAt(now)?.let { event ->
+                SeasonalChallenge(event, event.countProgress(
+                    records.asSequence().filter { it.category == MoveCategory.HAU }
+                        .map { it.completedAt }.asIterable(), now.timeInMillis))
+            },
         )
     }
 

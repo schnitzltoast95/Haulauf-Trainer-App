@@ -24,6 +24,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.myapplication.data.Move
 import com.example.myapplication.data.TrainingPreset
+import com.example.myapplication.data.Season
+import com.example.myapplication.data.SeasonalChallenge
+import com.example.myapplication.data.SeasonalEvent
 import com.example.myapplication.ui.theme.HaulaufCard
 import com.example.myapplication.ui.theme.HaulaufGoldDark
 import com.example.myapplication.ui.theme.HaulaufGoldLight
@@ -41,6 +44,8 @@ fun HomeScreen(
     onOpenSettings: () -> Unit,
     onOpenPresets: () -> Unit,
     onOpenStatistics: () -> Unit,
+    seasonalEvent: SeasonalEvent? = null,
+    seasonalChallenge: SeasonalChallenge? = null,
 ) {
     val s = LocalStrings.current
     val selectedMoveNames = allMoves
@@ -69,12 +74,16 @@ fun HomeScreen(
                 verticalArrangement = Arrangement.Center,
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                LogoSection()
+                if (seasonalEvent == null) LogoSection() else SeasonalLogo(seasonalEvent.season)
                 Spacer(Modifier.height(12.dp))
                 Text(s.appName, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold)
                 Text(s.trainer, style = MaterialTheme.typography.titleLarge,
                     color = MaterialTheme.colorScheme.primary)
-                Spacer(Modifier.height(32.dp))
+                if (seasonalChallenge != null) {
+                    Spacer(Modifier.height(16.dp))
+                    SeasonalChallengeSummary(seasonalChallenge, german, onOpenStatistics)
+                }
+                Spacer(Modifier.height(24.dp))
                 CurrentSessionCard(
                     preset = preset,
                     selectedMoveNames = selectedMoveNames,
@@ -106,6 +115,8 @@ fun HomeScreen(
 
             }
         }
+        SeasonalTrim(seasonalEvent?.season ?: Season.NONE,
+            Modifier.align(Alignment.TopCenter).padding(end = 72.dp))
         AppIconButton(
             onClick = onOpenSettings,
             modifier = Modifier.align(Alignment.TopEnd).padding(top = 8.dp, end = 16.dp)

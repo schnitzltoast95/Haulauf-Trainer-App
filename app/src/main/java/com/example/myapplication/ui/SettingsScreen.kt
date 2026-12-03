@@ -29,7 +29,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -92,7 +92,9 @@ fun SettingsScreen(
     onPresetChange: (TrainingPreset) -> Unit,
     onClose: () -> Unit,
     legacyAudio: Boolean = false,
-    onUseLegacyAudio: () -> Unit = {}
+    onUseLegacyAudio: () -> Unit = {},
+    onOpenLicenses: () -> Unit = {},
+    goldenNoodleKey: String? = null,
 ) {
     val s = LocalStrings.current
     val context = LocalContext.current
@@ -120,12 +122,11 @@ fun SettingsScreen(
         topBar = {
             TopAppBar(
                 title = { Text(s.settings) },
-                navigationIcon = {},
-                actions = {
+                navigationIcon = {
                     AppIconButton(onClick = onClose) {
                         Icon(
-                            imageVector = Icons.Filled.Close,
-                            contentDescription = s.close,
+                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = s.back,
                             tint = MaterialTheme.colorScheme.onSurface
                         )
                     }
@@ -293,6 +294,14 @@ fun SettingsScreen(
                 }
             }
 
+            TextButton(onClick = onOpenLicenses, modifier = Modifier.fillMaxWidth()) {
+                Text(if (german) "Open-Source-Lizenzen" else "Open-source licenses")
+            }
+            if (goldenNoodleKey != null) {
+                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.CenterEnd) {
+                    GoldenNoodle(goldenNoodleKey, german)
+                }
+            }
         }
     }
 

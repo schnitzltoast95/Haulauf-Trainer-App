@@ -29,3 +29,8 @@ User preference recorded on 2026-10-30: every future release includes a short vi
 - [ ] Follow brag's composition checks, render the MP4 and inspect the full result for accurate UI, readable text, pacing and audio levels. Pick a meaningful poster and bake it into frame zero as required by brag. Keep application sounds distinct from any soundtrack; use only appropriately licensed audio.
 - [ ] Save the video, poster, storyboard and share copy under a version-specific local artifact directory outside the tracked source tree. Preserve previous releases' outputs.
 - [ ] Upload the MP4 and poster alongside the signed APK and checksum. Link the showcase from the GitHub release notes, verify the uploaded assets and record their URLs in the release evidence. A release is not complete without its showcase unless the user explicitly waives it for that release.
+
+## Optimized release verification
+
+- [ ] Build and test the minified/shrunk release APK, not only debug. Cover training/TTS/background service, saved settings/presets, media imports and historical images, statistics and offline licenses.
+- [ ] Archive `app/build/outputs/mapping/release/mapping.txt` with the matching signed APK/version to retrace crash reports. Do not commit mapping files or signing credentials.
