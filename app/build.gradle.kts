@@ -68,6 +68,7 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
     implementation(libs.coil.compose)
+    implementation("io.coil-kt:coil-svg:2.5.0")
     implementation("io.coil-kt:coil-gif:2.5.0")
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

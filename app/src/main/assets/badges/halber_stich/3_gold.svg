@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="224" viewBox="0 0 192 224" role="img" aria-labelledby="title description">
+<title id="title">Kurzstreckenmeister – freigeschaltet</title>
+<desc id="description">Halber Stich | 3.000-mal Halber Stich ausführen | Stufe 3 von 4 | Variante B</desc>
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M96 18 C63 18 26 29 18 45 L17 108 C17 156 44 191 96 217 C148 191 175 156 175 108 L174 45 C166 29 129 18 96 18 Z" fill="#281c1a" stroke="#ffc421" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(1 0 0 1 36 31)">
+<path d="M59.42 27 L70.21000000000001 36.129999999999995 L81 21.19 L91.78999999999999 36.129999999999995 L102.58 27 L99.25999999999999 49.41 L62.74 49.41 Z" fill="#ffc421" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M65.23 43.599999999999994 L96.77 43.599999999999994" fill="none" stroke="#171315" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85" cy="75" r="25" fill="#e8882c" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85" cy="75" r="17" fill="#fff2d6" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85" cy="75" r="8.25" fill="#ffc421" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85" cy="75" r="2.5" fill="#171315" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(0 -0.58 0.58 0 88 106)">
+<rect x="-6" y="-43" width="12" height="22" rx="2" fill="#e8882c" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-6 -36 L6 -36 M-6 -29 L6 -29" fill="none" stroke="#171315" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="-45" r="8" fill="#ffc421" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-29 -22 Q0 -27 29 -22 Q34 -16 29 -10 Q0 -15 -29 -10 Q-34 -16 -29 -22 Z" fill="#ffc421" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-9 -11 L9 -11 L5 40 L0 58 L-5 40 Z" fill="#fff2d6" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(1 0 0 1 36 31)">
+<path d="M36 111 L85 111 M36 104 L36 118 M85 104 L85 118" fill="none" stroke="#b5b4b1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48 120 L60 109 L72 120 Z" fill="#ffc421" stroke="#171315" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M78 176.9 L80.76 183.2 L87.61 183.88 L82.47 188.45 L83.94 195.17 L78 191.7 L72.06 195.17 L73.53 188.45 L68.39 183.88 L75.24 183.2 Z" fill="#ffc421" stroke="#171315" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 182.9 L98.76 189.2 L105.61 189.88 L100.47 194.45 L101.94 201.17 L96 197.7 L90.06 201.17 L91.53 194.45 L86.39 189.88 L93.24 189.2 Z" fill="#ffc421" stroke="#171315" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 176.9 L116.76 183.2 L123.61 183.88 L118.47 188.45 L119.94 195.17 L114 191.7 L108.06 195.17 L109.53 188.45 L104.39 183.88 L111.24 183.2 Z" fill="#ffc421" stroke="#171315" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

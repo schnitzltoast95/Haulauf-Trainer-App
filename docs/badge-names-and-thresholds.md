@@ -1,4 +1,6 @@
-# Abzeichentitel und Trainingsumfang — 14. November 2026
+# Bestätigte Abzeichentitel und Trainingsumfang
+
+Die Titel entsprechen der bestätigten Spalte C im Blatt „Überarbeitung nach Feedback“ der [Abzeichenliste](https://docs.google.com/spreadsheets/d/1J_2G8XPXco6sjP3uDgUu7kzuY0IxohEwVcsLDHVeXWo/edit#gid=1).
 
 Die Stufen gelten je Übung: **250 / 1.000 / 3.000 / 10.000 Aufrufe**. Bei 15 Aufrufen je Bahn entspricht dies ungefähr 17 / 67 / 200 / 667 Bahnen derselben Übung. Das ist eine Produktentscheidung, keine historische Trainingsnorm. Die App zählt Ansagen, nicht beobachtete Bewegungen; verknüpfte Varianten zählen weiterhin mit. Vorhandene Zähler bleiben erhalten, erreichte Stufen werden anhand der neuen Grenzen neu berechnet.
 
@@ -6,33 +8,34 @@ Grundlage für die Namen ist die vorhandene Einzelprüfung in [HISTORICAL_SOURCE
 
 Oberhau und Scheitelhau überschneiden sich bei Meyer; die Titel erfinden keine historische Trennlinie. Die fünf Stichnamen sind moderne App-Drills: Titel beziehen sich auf ihre App-Beschreibung, nicht auf vermeintlich belegte Einzeltechniken. Englische Titel bleiben die vorhandenen neutralen Rangbezeichnungen.
 
-| Übung | Stufe 1 | Stufe 2 | Stufe 3 | Stufe 4 |
+| Übung | 250 Aufrufe | 1.000 Aufrufe | 3.000 Aufrufe | 10.000 Aufrufe |
 | --- | --- | --- | --- | --- |
-| oberhau | Dachklopfer | Kronenspalter | Scheitelrichter | Zwergenschlächter |
-| unterhau | Aufsteiger | Klingenheber | Tiefstarter | Aufstand von unten |
-| twerhau | Quereinsteiger | Querfechter | Zwerchmeister | Alles läuft quer |
-| schielhau | Schneidenwender | Gegenhaukenner | Meister der kurzen Schneide | Kurz und schneidig |
-| krumphau | Winkelspieler | Handkreuzer | Klingenfänger | Meister ums Eck |
-| scheitelhau | Linienfinder | Scheitelteiler | Kronenspalter | Scheitel nach Maß |
-| zornhau | Schulterstarter | Diagonalklinge | Zornmeister | Donner von der Schulter |
-| sturzhau | Spitzenwender | Ochs im Anflug | Sturzmeister | Oben hui, Spitze voraus |
-| prellhau | Rückpraller | Flachklopfer | Prellmeister | Kommt alles zurück |
-| blendhau | Klingenbinder | Heftwender | Schnellklinge | Überraschung im Band |
-| vom_tag | Hochwache | Dachwächter | Meister der Oberhut | Alles Gute kommt von oben |
-| alber | Bodenwache | Tiefhalter | Meister der tiefen Hut | Tiefenentspannt |
-| pflug | Furchenzieher | Spitzenpflüger | Meister der Furche | Gut bestellt |
-| ochs | Hornträger | Hochhutwächter | Meister der Hörner | Spitze Hörner |
-| gerader_stich | Linienfinder | Punktlandung | Meister der Geraden | Direkt auf den Punkt |
-| halber_stich | Kurzstarter | Distanzkenner | Meister der kurzen Strecke | In der Kürze liegt die Spitze |
-| wechselstich | Seitenwechsler | Linienwechsler | Wechselmeister | Neue Linie, gleicher Punkt |
-| durchstich | Lückenfinder | Lückennutzer | Meister der offenen Linie | Lücke genutzt |
-| unterstich | Tiefstarter | Aufwärtsspitze | Meister der unteren Linie | Spitze von unten |
+| oberhau | Schulterklopfer | Kragenknacker | Schulterspalter | Aus eins mach zwei |
+| unterhau | Tiefstarter | Aufsteiger | Kellerrebell | Zwergenschlächter |
+| twerhau | Helikopter des Todes | Seitenhieb | Breitseite | Horizonterweiterer |
+| schielhau | Platzmacher | Kante zeigen | Kurz und schneidig | Platzhirsch |
+| krumphau | Krumme Sache | Schräger Vogel | Kurvenkünstler | Gerade kann jeder |
+| scheitelhau | Scheitelzieher | Scheitelrichter | Scheitelspalter | Kahlschlag |
+| zornhau | Grummelgeselle | Streithansel | Zornfürst | Zorn des Jüngsten Gerichts |
+| sturzhau | Spitzenwender | Überflieger | Im Sturzflug | Tod von oben |
+| prellhau | Ohrklopfer | Schellenverteiler | Backpfeifenbaron | Das klingelt morgen noch |
+| blendhau | Bandpraktikant | Überraschungsbeauftragter | Kopfblitzmeister | Albtraum im Band |
+| vom_tag | Hochhalter | Dachwächter | Wolkenkratzer | Das Dach der Welt |
+| alber | Bodenständig | Tiefstapler | Tiefenwirkung | Auf alles gefasst |
+| pflug | Ackergaul | Kleinbauer | Großbauer | Furche und Schrecken |
+| ochs | Sturkopf | Hornochse | Kampfstier | Minotaurus |
+| gerader_stich | Spitzenlehrling | Punktlanderer | Herr der Geraden | Adlerauge |
+| halber_stich | Kurzpraktikant | Kurzstreckenpieker | Kurzstreckenmeister | Großmeister der kleinen Wege |
+| wechselstich | Seitenwechsel | Kapitelwechsel | Plot Twist | Das Ende bestimme ich |
+| durchstich | Lückenlehrling | Lückenjäger | Lückenfürst | Lückenimperator |
+| unterstich | Kellerlehrling | Kellerpieker | Untergrundboss | Herr der Unterwelt |
+| eigene Übung | [Übungsname] · Lehrling | [Übungsname] · Kenner | [Übungsname] · Könner | [Übungsname] · Legende |
 
 ## Bezug der Titel zur Technik
 
-- Ober-/Scheitelhau: gerader Hau von oben zum Kopf (I.9v, I.11r); Dach, Krone und Scheitel sind spielerische Ziel-/Richtungsbilder. „Zwergenschlächter“ bleibt als bereits gewünschter Fantasietitel erhalten, nicht als historische Zuschreibung.
-- Unterhau: aufsteigender Hau, hoch endendes Heft (I.11v).
-- Twerhau: quer geführter Hau bei hohem Heft (I.12v).
+- Ober-/Scheitelhau: Bei Meyer überschneiden sich die Begriffe für den geraden Hau von oben (I.9v, I.11r). Die bestätigte Oberhau-Reihe greift das gewünschte Trainingsbild zwischen Kopf und Schulter auf; die Scheitelhau-Reihe bleibt beim Scheitelmotiv. Das ist eine moderne Namensentscheidung, keine historische Trennung.
+- Unterhau: aufsteigender Hau, hoch endendes Heft (I.11v). „Zwergenschlächter“ ist der ausdrücklich diesem Hau zugeordnete Fantasietitel.
+- Twerhau (Querhau): horizontal geführter Hau bei hohem Heft (I.12v). „Helikopter des Todes“ steht bewusst am Anfang als ironischer Anfängerfehler-Witz; die weiteren Titel greifen die seitlich-horizontale Richtung auf.
 - Schielhau: Wenden der kurzen Schneide im Gegenhau (I.11v).
 - Krumphau: gekreuzte Hände, seitliches Austreten, Gegenhau gegen Klinge oder Hände (I.12v).
 - Zornhau: kräftiger diagonaler Schulterhau (I.11r).
@@ -40,7 +43,7 @@ Oberhau und Scheitelhau überschneiden sich bei Meyer; die Titel erfinden keine 
 - Prellhau: Flachschlag und Rückprall; nicht bloß zufälliges Abprallen an einer Klinge (I.13r–I.14r).
 - Blendhau: Arbeit aus dem Band, Heft durchwinden und Klinge zum Kopf schnellen (I.14r); kein unbelegter Nebel-/Blendzauber.
 - Vom Tag: hohe Hut über dem Kopf (I.6v–I.7v); Sonnen- und Tageszeitbilder entfallen.
-- Alber/Olber: tiefe Spitze vor dem vorderen Fuß (I.7v); „Tiefenentspannt“ ist Humor, keine Aufforderung zu unaufmerksamer Haltung.
+- Alber/Olber: tiefe Spitze vor dem vorderen Fuß (I.7v). Die bestätigte Reihe spielt mit Tiefe und Bereitschaft in einer Hut; „Auf alles gefasst“ benennt die Bereitschaft, keine bereits ausgeführte Aktion.
 - Pflug: tiefes Heft und vorwärts gerichtete Spitze (I.6v), landwirtschaftliches Namensbild spielerisch aufgegriffen.
 - Ochs: hohes Heft neben dem Kopf, Spitze vorwärts (I.6v), Hörner als Namensbild.
 - Stichdrills: gerade Linie, verkürzter Ansatz, Linienwechsel, offene Linie und aufsteigende Richtung entsprechend den vorhandenen App-Beschreibungen. Keine Gleichsetzung von Halber Stich mit Halbschwert oder Durchstich mit Durchwechseln.

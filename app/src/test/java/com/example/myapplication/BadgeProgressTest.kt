@@ -31,19 +31,19 @@ class BadgeProgressTest {
         }
     }
 
-    @Test fun titlesAreDiscoveredOnlyWhenTheirLevelHasStarted() {
-        val titles = badgeTitles("oberhau", "Oberhau", true)
-        assertEquals(List(4) { "???" }, BadgeProgress(move("oberhau",0),0).visibleTitles(true))
-        assertEquals(listOf(titles[0], "???", "???", "???"),
-            BadgeProgress(move("oberhau",1),1).visibleTitles(true))
-        BADGE_THRESHOLDS.dropLast(1).forEachIndexed { index, threshold ->
-            val atBoundary = BadgeProgress(move("oberhau",threshold),threshold).visibleTitles(true)
-            assertEquals(titles.take(index + 1), atBoundary.take(index + 1))
-            assertEquals("???", atBoundary[index + 1])
-            assertEquals(titles[index + 1],
-                BadgeProgress(move("oberhau",threshold + 1),threshold + 1).visibleTitles(true)[index + 1])
+    @Test fun onlyUnstartedExercisesHideTitlesInEitherLanguage() {
+        listOf("oberhau", "custom").forEach { id ->
+            listOf(true, false).forEach { german ->
+                val titles = badgeTitles(id, id, german)
+                listOf(-1, 0).forEach { count ->
+                    assertEquals(List(4) { "???" }, BadgeProgress(move(id,count),count).visibleTitles(german))
+                }
+                val counts = listOf(1) + BADGE_THRESHOLDS.flatMap { listOf(it - 1, it, it + 1) }
+                counts.forEach { count ->
+                    assertEquals(titles, BadgeProgress(move(id,count),count).visibleTitles(german))
+                }
+            }
         }
-        assertEquals(titles, BadgeProgress(move("oberhau",10000),10000).visibleTitles(true))
     }
 
     @Test fun zeroAndFinalLevelHaveValidProgressAndTitle() {
