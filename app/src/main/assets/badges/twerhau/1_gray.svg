@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="224" viewBox="0 0 192 224" role="img" aria-labelledby="title description">
+<title id="title">Helikopter des Todes – gesperrt</title>
+<desc id="description">Twerhau | 250-mal Twerhau ausführen | Stufe 1 von 4 | Variante B</desc>
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M96 18 C63 18 26 29 18 45 L17 108 C17 156 44 191 96 217 C148 191 175 156 175 108 L174 45 C166 29 129 18 96 18 Z" fill="#292929" stroke="#bdbdbd" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(1 0 0 1 36 31)">
+<path d="M38.25 92.78 Q33.9 73.64 60 72.77 Q86.1 73.64 81.75 92.78 L74.78999999999999 105.83 L73.05 118.88 L46.95 118.88 L45.21 105.83 Z" fill="#e0e0e0" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M43.47 91.04 L56.52 87.56 L56.52 98.87 L46.95 100.61 Z" fill="#151515" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76.53 91.04 L63.48 87.56 L63.48 98.87 L73.05 100.61 Z" fill="#151515" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 99.74 L55.65 105.83 L64.35 105.83 Z" fill="#151515" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M53.91 109.31 L53.91 118.88 M60 109.31 L60 118.88 M66.09 109.31 L66.09 118.88" fill="none" stroke="#151515" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M37 78 L43 62 L77 62 L83 78 Z" fill="#9f9f9f" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M11 53 C20 23 98 23 109 53 C112 69 91 77 77 73" fill="none" stroke="#929292" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74 63 L91 72 L75 83 Z" fill="#bdbdbd" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(0 -0.94 0.94 0 96 80)">
+<rect x="-6" y="-43" width="12" height="22" rx="2" fill="#929292" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-6 -36 L6 -36 M-6 -29 L6 -29" fill="none" stroke="#151515" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="-45" r="8" fill="#bdbdbd" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-29 -22 Q0 -27 29 -22 Q34 -16 29 -10 Q0 -15 -29 -10 Q-34 -16 -29 -22 Z" fill="#bdbdbd" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-9 -11 L9 -11 L5 40 L0 58 L-5 40 Z" fill="#e0e0e0" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M96 176.9 L98.76 183.2 L105.61 183.88 L100.47 188.45 L101.94 195.17 L96 191.7 L90.06 195.17 L91.53 188.45 L86.39 183.88 L93.24 183.2 Z" fill="#bdbdbd" stroke="#151515" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

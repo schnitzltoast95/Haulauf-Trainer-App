@@ -27,3 +27,10 @@ private val germanBadges = mapOf(
 fun badgeTitles(moveId: String, moveName: String, german: Boolean): List<String> =
     if (german) germanBadges[moveId] ?: listOf("$moveName · Lehrling", "$moveName · Kenner", "$moveName · Könner", "$moveName · Legende")
     else listOf("$moveName · Apprentice", "$moveName · Adept", "$moveName · Expert", "$moveName · Legend")
+
+fun badgeArtworkAsset(moveId: String, level: Int, earned: Boolean): String {
+    require(level in 1..BADGE_THRESHOLDS.size)
+    val group = moveId.takeIf { it in germanBadges } ?: "custom"
+    val state = if (earned) "gold" else "gray"
+    return "badges/$group/${level}_$state.svg"
+}

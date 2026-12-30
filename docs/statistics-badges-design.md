@@ -18,7 +18,7 @@ Gezählt werden abgeschlossene Reaktionsfenster, auch aus abgebrochenen Training
 
 ## Gestaltung
 
-Die Oberfläche verwendet das bestehende Schwarz/Gold, Material-Typografie, 16-dp-Ecken und die gemeinsamen Aktionsbuttons aus [Button-System](button-system.md). Kleine Vektorschilde zeigen das Kategoriezeichen und vier Stufenpunkte. Ab der ersten erreichten Stufe wird das Wappen goldfarben, davor bleibt es neutral. Es werden keine neuen Rastergrafiken benötigt.
+Die Oberfläche verwendet das bestehende Schwarz/Gold, Material-Typografie, 16-dp-Ecken und die gemeinsamen Aktionsbuttons aus [Button-System](button-system.md). Die individuellen SVG-Schilde aus [Motivserie B](badge-artwork.md) zeigen ein bis vier Sterne entsprechend ihrer Stufe. Erreichte Stufen erscheinen goldfarben, die übrigen grau.
 
 Fortschrittsbalken auf Übersicht und Sammlung verwenden denselben Stil wie die Wochenchallenge, ohne separaten Endpunkt. „In Arbeit“ und der zusätzliche Sammlungsknopf entfallen.
 
@@ -26,6 +26,6 @@ Fortschrittsbalken auf Übersicht und Sammlung verwenden denselben Stil wie die 
 
 Der bisherige Oberflächenstand wurde in einer separaten Test-App auf Nothing A001 / Android 16 geprüft. Die drei Bildschirmtests decken Sammlung, Detailansicht, erreichte Titel, verborgene Titel und englische Beschriftungen ab. Die fünf Abzeichen-Unit-Tests prüfen Rangfolge, Varianten, Stufengrenzen und die Entdeckung der Titel. Frühere Layoutstände wurden zusätzlich mit Schriftfaktor 1,3 geprüft; der damalige finale Stand mit normaler Schrift. Tablet-Darstellung wurde nicht auf einem Gerät geprüft.
 
-Die Übernahme der bestätigten Namen und die Sichtbarkeit aller Titel ab dem ersten Aufruf wurden erneut geprüft: 17 Unit-Tests und alle drei Abzeichen-Bildschirmtests auf Nothing A001 / Android 16 bestanden. App- und Instrumentierungsbuild sowie Android Lint liefen erfolgreich. Die Bildschirmtests verwenden die getrennte Test-App mit eigenen Testdaten; die reguläre Installation bleibt erhalten.
+Die Übernahme der bestätigten Namen, die Sichtbarkeit aller Titel ab dem ersten Aufruf und die SVG-Motive wurden erneut geprüft: 17 Unit-Tests und alle vier Abzeichen-Gerätetests auf Nothing A001 / Android 16 bestanden. Der zusätzliche Test lädt alle 160 SVGs offline. Screenshots zeigen die goldenen Oberhau- und grauen Schielhau-Motive. App- und Instrumentierungsbuild sowie Android Lint liefen erfolgreich. Die automatisierten Gerätetests verwenden die getrennte Test-App mit eigenen Testdaten.
 
 Die separate Test-App kombiniert Statistik und Aussprachekorrektur. Ihre Paketkennung, Testdaten und Bezeichnung sind nicht Bestandteil der Produktänderung. Die ursprüngliche App-Installation wurde beim Gerätetest nicht ersetzt.

@@ -117,7 +117,7 @@ private fun BadgeHighlights(badges: List<BadgeProgress>, german: Boolean, onSele
                             .padding(horizontal = 4.dp, vertical = 8.dp),
                             horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            BadgeEmblem(badge.earnedLevels, badge.move.category, Modifier.size(72.dp))
+                            BadgeEmblem(badge.move.id, badge.titleIndex + 1, badge.earnedLevels > 0, Modifier.size(72.dp))
                             Text(title, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center,
                                 style = MaterialTheme.typography.titleSmall)
                             Text(badge.move.name, modifier = Modifier.fillMaxWidth(),
@@ -196,7 +196,7 @@ private fun BadgeRow(badge: BadgeProgress, german: Boolean, onClick: () -> Unit)
         }.clickable(role = Role.Button, onClickLabel = if (german) "Abzeichen ansehen" else "View badge", onClick = onClick)) {
         Row(Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(16.dp),
             verticalAlignment = Alignment.CenterVertically) {
-            BadgeEmblem(badge.earnedLevels, badge.move.category, Modifier.size(64.dp))
+            BadgeEmblem(badge.move.id, badge.titleIndex + 1, badge.earnedLevels > 0, Modifier.size(64.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(titles[badge.titleIndex], style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Text(badge.move.name + if (badge.move.deleted) {
@@ -237,7 +237,7 @@ private fun BadgeDetails(badge: BadgeProgress, german: Boolean, onClose: () -> U
             val earned = badge.count >= BADGE_THRESHOLDS[index]
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-                BadgeEmblem(if (earned) index+1 else 0, badge.move.category, Modifier.size(56.dp))
+                BadgeEmblem(badge.move.id, index + 1, earned, Modifier.size(56.dp))
                 Column(Modifier.weight(1f)) {
                     Text(titles[index], style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                     Text(if (german) "${BADGE_THRESHOLDS[index]} Aufrufe · ${if (earned) "Erreicht" else "Noch gesperrt"}"

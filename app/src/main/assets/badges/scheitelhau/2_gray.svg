@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="224" viewBox="0 0 192 224" role="img" aria-labelledby="title description">
+<title id="title">Scheitelrichter – gesperrt</title>
+<desc id="description">Scheitelhau | 1.000-mal Scheitelhau ausführen | Stufe 2 von 4 | Variante B</desc>
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M96 18 C63 18 26 29 18 45 L17 108 C17 156 44 191 96 217 C148 191 175 156 175 108 L174 45 C166 29 129 18 96 18 Z" fill="#292929" stroke="#bdbdbd" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(1 0 0 1 36 31)">
+<path d="M38.42 93 Q36.760000000000005 69.76 60 67.27 Q83.24 69.76 81.58 93 L76.6 109.6 Q60 123.71 43.400000000000006 109.6 Z" fill="#e0e0e0" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="38.42" cy="93.83" rx="4.1499999999999995" ry="6.64" fill="#e0e0e0" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="81.58" cy="93.83" rx="4.1499999999999995" ry="6.64" fill="#e0e0e0" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.72 88.02 L54.19 88.02 M65.81 88.02 L73.28 88.02" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 91.34 L57.51 98.81 L62.49 98.81" fill="none" stroke="#151515" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M53.36 105.45 Q60 111.25999999999999 66.64 105.45" fill="none" stroke="#151515" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M35 83 Q27 48 59 48 L59 68 Q48 73 35 83 Z" fill="#929292" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 83 Q93 48 61 48 L61 68 Q72 73 85 83 Z" fill="#929292" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="18" y="44" width="84" height="12" rx="2" fill="#9f9f9f" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 44 L30 51 M42 44 L42 49 M54 44 L54 51 M66 44 L66 49 M78 44 L78 51 M90 44 L90 49" fill="none" stroke="#151515" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(0.68 0 0 0.68 96 56)">
+<rect x="-6" y="-43" width="12" height="22" rx="2" fill="#929292" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-6 -36 L6 -36 M-6 -29 L6 -29" fill="none" stroke="#151515" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="-45" r="8" fill="#bdbdbd" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-29 -22 Q0 -27 29 -22 Q34 -16 29 -10 Q0 -15 -29 -10 Q-34 -16 -29 -22 Z" fill="#bdbdbd" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-9 -11 L9 -11 L5 40 L0 58 L-5 40 Z" fill="#e0e0e0" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="matrix(1 0 0 1 0 0)">
+<path d="M87 176.9 L89.76 183.2 L96.61 183.88 L91.47 188.45 L92.94 195.17 L87 191.7 L81.06 195.17 L82.53 188.45 L77.39 183.88 L84.24 183.2 Z" fill="#bdbdbd" stroke="#151515" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105 176.9 L107.76 183.2 L114.61 183.88 L109.47 188.45 L110.94 195.17 L105 191.7 L99.06 195.17 L100.53 188.45 L95.39 183.88 L102.24 183.2 Z" fill="#bdbdbd" stroke="#151515" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
