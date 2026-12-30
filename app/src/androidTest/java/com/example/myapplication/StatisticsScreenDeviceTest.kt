@@ -23,10 +23,10 @@ class StatisticsScreenDeviceTest {
                 moves=rows,challenge=WeeklyChallenge(0,1000,30)),true,{})
         } }
         compose.onNodeWithText("Dein Training auf einen Blick").assertIsDisplayed()
-        scrollTo("Zwergenschlächter"); compose.onNodeWithText("Zwergenschlächter").performClick()
+        scrollTo("Aus eins mach zwei"); compose.onNodeWithText("Aus eins mach zwei").performClick()
         compose.onNodeWithText("10000 Aufrufe · Erreicht").assertExists()
         compose.onNodeWithContentDescription("Schließen").performClick()
-        scrollTo("Hornträger"); compose.onNodeWithText("Hornträger").assertIsDisplayed()
+        scrollTo("Sturkopf"); compose.onNodeWithText("Sturkopf").assertIsDisplayed()
         compose.onNodeWithText("Custom (gelöscht)").assertDoesNotExist()
         compose.onNodeWithText("Alle Abzeichen").assertDoesNotExist(); compose.onNodeWithContentDescription("Alle Abzeichen ansehen").performClick()
         compose.onNodeWithText("6 von 16 Titeln erreicht").assertIsDisplayed()
@@ -35,15 +35,17 @@ class StatisticsScreenDeviceTest {
         compose.onNodeWithText("Dein Training auf einen Blick").assertIsDisplayed()
     }
 
-    @Test fun startedBadgeRevealsOnlyItsCurrentTitleInDetails() {
+    @Test fun startedBadgeRevealsAllTitlesBeforeAnyLevelIsEarned() {
         compose.setContent { MyApplicationTheme(darkTheme=true) {
             StatisticsScreen(StatisticsSnapshot(moves=listOf(MoveStat("schielhau","Schielhau",MoveCategory.HAU,1,false))),true,{})
         } }
-        scrollTo("Schneidenwender"); compose.onNodeWithText("Schneidenwender").performClick()
-        compose.onAllNodesWithText("Schneidenwender").onLast().assertIsDisplayed()
-        compose.onNodeWithText("Gegenhaukenner").assertDoesNotExist()
-        compose.onNodeWithText("Meister der kurzen Schneide").assertDoesNotExist()
-        compose.onNodeWithText("Kurz und schneidig").assertDoesNotExist()
+        scrollTo("Platzmacher"); compose.onNodeWithText("Platzmacher").performClick()
+        compose.onAllNodesWithText("Platzmacher").onLast().assertIsDisplayed()
+        compose.onNodeWithText("Kante zeigen").assertExists()
+        compose.onNodeWithText("Kurz und schneidig").assertExists()
+        compose.onNodeWithText("Platzhirsch").assertExists()
+        compose.onNodeWithText("???").assertDoesNotExist()
+        compose.onNodeWithText("250 Aufrufe · Noch gesperrt").assertExists()
         compose.onNodeWithContentDescription("Schließen").performClick()
     }
 

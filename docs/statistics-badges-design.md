@@ -13,7 +13,7 @@ Gezählt werden abgeschlossene Reaktionsfenster, auch aus abgebrochenen Training
 - Highlights stehen bei normaler Schrift nebeneinander. Bei großer Schrift oder wenig Breite werden zwei Spalten verwendet; die Seite bleibt scrollbar.
 - Ein Highlight zeigt Wappen, Titel, Übungsname, gegebenenfalls erreichte Stufen sowie Fortschrittsbalken und „X von Y“.
 - Einziger Zugang zur vollständigen Sammlung ist der zugängliche Pfeil neben „Deine Abzeichen“. Die Sammlung ist nach Übungenkategorien gegliedert. Antippen eines Abzeichens öffnet die vier Stufen in einer Detailansicht.
-- Noch nicht begonnene Stufen zeigen in allen Ansichten „???“. Der erste Titel wird ab einem Aufruf sichtbar, weitere Titel nach dem ersten Aufruf oberhalb der jeweils vorigen Stufengrenze. Erreichte Titel bleiben sichtbar. Übungsnamen und Anforderungen bleiben immer lesbar. Dies gilt in beiden Sprachen.
+- Übungen ohne Abzeichenfortschritt zeigen in allen Ansichten „???“. Ab dem ersten gezählten Aufruf sind alle vier Titel der Übung sichtbar, da dieselben Aufrufe auf alle vier Zielstufen zählen. Sichtbare Titel sind weiterhin erst beim jeweiligen Stufenziel erreicht. Übungsnamen und Anforderungen bleiben immer lesbar. Dies gilt in beiden Sprachen und für eigene Übungen.
 - Die deutschen Titel beziehen sich auf Bewegung und Funktion der Techniken. Sie sind moderne Wortspiele, keine historischen Rangbezeichnungen. Alle Titel und ihre Herleitung stehen in [Abzeichentitel und Trainingsumfang](badge-names-and-thresholds.md).
 
 ## Gestaltung
@@ -24,6 +24,8 @@ Fortschrittsbalken auf Übersicht und Sammlung verwenden denselben Stil wie die 
 
 ## Prüfung
 
-Die endgültige Oberfläche wurde in einer separaten Test-App auf Nothing A001 / Android 16 geprüft. Die drei Bildschirmtests decken Sammlung, Detailansicht, erreichte Titel, verborgene Titel und englische Beschriftungen ab. Die fünf Abzeichen-Unit-Tests prüfen Rangfolge, Varianten, Stufengrenzen und die Entdeckung der Titel. Frühere Layoutstände wurden zusätzlich mit Schriftfaktor 1,3 geprüft; der finale Stand mit normaler Schrift. Tablet-Darstellung wurde nicht auf einem Gerät geprüft.
+Der bisherige Oberflächenstand wurde in einer separaten Test-App auf Nothing A001 / Android 16 geprüft. Die drei Bildschirmtests decken Sammlung, Detailansicht, erreichte Titel, verborgene Titel und englische Beschriftungen ab. Die fünf Abzeichen-Unit-Tests prüfen Rangfolge, Varianten, Stufengrenzen und die Entdeckung der Titel. Frühere Layoutstände wurden zusätzlich mit Schriftfaktor 1,3 geprüft; der damalige finale Stand mit normaler Schrift. Tablet-Darstellung wurde nicht auf einem Gerät geprüft.
+
+Die Übernahme der bestätigten Namen und die Sichtbarkeit aller Titel ab dem ersten Aufruf werden ohne angeschlossenes Gerät geprüft. Der angepasste Bildschirmtest ist für einen späteren Gerätelauf vorbereitet.
 
 Die separate Test-App kombiniert Statistik und Aussprachekorrektur. Ihre Paketkennung, Testdaten und Bezeichnung sind nicht Bestandteil der Produktänderung. Die ursprüngliche App-Installation wurde beim Gerätetest nicht ersetzt.
