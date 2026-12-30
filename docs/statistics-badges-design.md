@@ -26,6 +26,6 @@ Fortschrittsbalken auf Übersicht und Sammlung verwenden denselben Stil wie die 
 
 Der bisherige Oberflächenstand wurde in einer separaten Test-App auf Nothing A001 / Android 16 geprüft. Die drei Bildschirmtests decken Sammlung, Detailansicht, erreichte Titel, verborgene Titel und englische Beschriftungen ab. Die fünf Abzeichen-Unit-Tests prüfen Rangfolge, Varianten, Stufengrenzen und die Entdeckung der Titel. Frühere Layoutstände wurden zusätzlich mit Schriftfaktor 1,3 geprüft; der damalige finale Stand mit normaler Schrift. Tablet-Darstellung wurde nicht auf einem Gerät geprüft.
 
-Die Übernahme der bestätigten Namen und die Sichtbarkeit aller Titel ab dem ersten Aufruf werden ohne angeschlossenes Gerät geprüft. Der angepasste Bildschirmtest ist für einen späteren Gerätelauf vorbereitet.
+Die Übernahme der bestätigten Namen und die Sichtbarkeit aller Titel ab dem ersten Aufruf wurden erneut geprüft: 17 Unit-Tests und alle drei Abzeichen-Bildschirmtests auf Nothing A001 / Android 16 bestanden. App- und Instrumentierungsbuild sowie Android Lint liefen erfolgreich. Die Bildschirmtests verwenden die getrennte Test-App mit eigenen Testdaten; die reguläre Installation bleibt erhalten.
 
 Die separate Test-App kombiniert Statistik und Aussprachekorrektur. Ihre Paketkennung, Testdaten und Bezeichnung sind nicht Bestandteil der Produktänderung. Die ursprüngliche App-Installation wurde beim Gerätetest nicht ersetzt.
